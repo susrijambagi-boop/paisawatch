@@ -4,7 +4,7 @@
     "performance": "https://prsindia.org/mptrack/18th-lok-sabha (PRS Legislative Research)",
     "pcState": "datameet/maps india_pc_2019"
   },
-  "scrapedAt": "2026-12-04T03:49:07.879Z",
+  "scrapedAt": "2026-12-05T11:25:10.632Z",
   "count": 486,
   "records": [
     {
@@ -20,12 +20,12 @@
       "liabilities": 8867236,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=2408",
       "prs": {
-        "attendance": 64,
+        "attendance": 65,
         "debates": 0,
         "questions": 88,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/aashtikar-patil-nagesh-bapurao"
       },
@@ -45,11 +45,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=7591",
       "prs": {
         "attendance": 45,
-        "debates": 29,
+        "debates": 30,
         "questions": 20,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/abdul-rashid-sheikh"
       },
@@ -69,11 +69,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=1702",
       "prs": {
         "attendance": 94,
-        "debates": 51,
+        "debates": 52,
         "questions": 50,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/abhay-kumar-sinha"
       },
@@ -97,7 +97,7 @@
         "questions": 0,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/abhijit-gangopadhyay"
       },
@@ -116,12 +116,12 @@
       "liabilities": 3600000,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=9008",
       "prs": {
-        "attendance": 28,
+        "attendance": 29,
         "debates": 4,
         "questions": 69,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/abhishek-banerjee"
       },
@@ -140,12 +140,12 @@
       "liabilities": 0,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=3377",
       "prs": {
-        "attendance": 81,
+        "attendance": 82,
         "debates": 5,
         "questions": 70,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/abu-taher-khan"
       },
@@ -195,11 +195,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=6007",
       "prs": {
         "attendance": 97,
-        "debates": 51,
+        "debates": 52,
         "questions": 156,
         "pmb": 2,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/adv-gowaal-kagada-padavi"
       },
@@ -248,12 +248,12 @@
       "liabilities": 0,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=9428",
       "prs": {
-        "attendance": 81,
+        "attendance": 82,
         "debates": 3,
         "questions": 0,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/afzal-ansari"
       },
@@ -296,12 +296,12 @@
       "liabilities": 1905347,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=997",
       "prs": {
-        "attendance": 95,
+        "attendance": 96,
         "debates": 21,
         "questions": 67,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/ajay-bhatt"
       },
@@ -320,12 +320,12 @@
       "liabilities": 4980480,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=1930",
       "prs": {
-        "attendance": 43,
+        "attendance": 44,
         "debates": 1,
         "questions": 111,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/ajay-kumar-mandal"
       },
@@ -373,7 +373,7 @@
         "questions": 23,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/ajendra-singh-lodhi"
       },
@@ -393,11 +393,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=6236",
       "prs": {
         "attendance": 45,
-        "debates": 18,
+        "debates": 20,
         "questions": 0,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/akhilesh-yadav"
       },
@@ -416,12 +416,12 @@
       "liabilities": 4400000,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=340",
       "prs": {
-        "attendance": 70,
+        "attendance": 71,
         "debates": 4,
         "questions": 0,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/alfred-kanngam-s-arthur"
       },
@@ -445,7 +445,7 @@
         "questions": 136,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/amar-sharadrao-kale"
       },
@@ -465,11 +465,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=8748",
       "prs": {
         "attendance": 97,
-        "debates": 19,
+        "debates": 20,
         "questions": 151,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/amar-singh"
       },
@@ -508,7 +508,7 @@
         "questions": 148,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/amraram"
       },
@@ -527,12 +527,12 @@
       "liabilities": 44673348,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=8745",
       "prs": {
-        "attendance": 66,
+        "attendance": 67,
         "debates": 18,
         "questions": 85,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/amrinder-singh-raja-warring"
       },
@@ -556,7 +556,7 @@
         "questions": 0,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/amritpal-singh"
       },
@@ -575,12 +575,12 @@
       "liabilities": 960867,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=5215",
       "prs": {
-        "attendance": 95,
-        "debates": 43,
+        "attendance": 96,
+        "debates": 44,
         "questions": 132,
         "pmb": 2,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/anand-bhadauriya"
       },
@@ -604,7 +604,7 @@
         "questions": 93,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/anand-kumar"
       },
@@ -628,7 +628,7 @@
         "questions": 123,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/ananta-nayak"
       },
@@ -652,7 +652,7 @@
         "questions": 61,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/angomcha-bimol-akoijam"
       },
@@ -676,7 +676,7 @@
         "questions": 14,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/anil-baluni"
       },
@@ -695,12 +695,12 @@
       "liabilities": 30346543,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=5170",
       "prs": {
-        "attendance": 88,
+        "attendance": 89,
         "debates": 11,
         "questions": 139,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/anil-firojiya"
       },
@@ -719,12 +719,12 @@
       "liabilities": 186900,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=5066",
       "prs": {
-        "attendance": 82,
+        "attendance": 83,
         "debates": 23,
         "questions": 91,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/anita-nagarsingh-chouhan"
       },
@@ -748,7 +748,7 @@
         "questions": 33,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/anita-subhadarshini"
       },
@@ -796,7 +796,7 @@
         "questions": 69,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/anoop-pradhan-balmiki"
       },
@@ -820,7 +820,7 @@
         "questions": 188,
         "pmb": 1,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/anup-sanjay-dhotre"
       },
@@ -868,7 +868,7 @@
         "questions": 217,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/anurag-sharma"
       },
@@ -888,11 +888,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=8760",
       "prs": {
         "attendance": 92,
-        "debates": 36,
+        "debates": 37,
         "questions": 182,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/anurag-singh-thakur"
       },
@@ -912,11 +912,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=8040",
       "prs": {
         "attendance": 86,
-        "debates": 12,
+        "debates": 13,
         "questions": 185,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/aparajita-sarangi"
       },
@@ -940,7 +940,7 @@
         "questions": 180,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/appalanaidu-kalisetti"
       },
@@ -983,12 +983,12 @@
       "liabilities": 31204393,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=1681",
       "prs": {
-        "attendance": 82,
+        "attendance": 83,
         "debates": 22,
         "questions": 180,
         "pmb": 3,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/arun-bharti"
       },
@@ -1012,7 +1012,7 @@
         "questions": 183,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/arun-govil"
       },
@@ -1036,7 +1036,7 @@
         "questions": 147,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/arun-kumar-sagar"
       },
@@ -1060,7 +1060,7 @@
         "questions": 90,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/arun-nehru"
       },
@@ -1084,7 +1084,7 @@
         "questions": 167,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/aruna-d-k"
       },
@@ -1103,12 +1103,12 @@
       "liabilities": 65685037,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=7977",
       "prs": {
-        "attendance": 45,
+        "attendance": 46,
         "debates": 2,
         "questions": 24,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/arup-chakraborty"
       },
@@ -1132,7 +1132,7 @@
         "questions": 140,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/arvind-dharmapuri"
       },
@@ -1167,11 +1167,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=5228",
       "prs": {
         "attendance": 86,
-        "debates": 34,
+        "debates": 35,
         "questions": 127,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/asaduddin-owaisi"
       },
@@ -1195,7 +1195,7 @@
         "questions": 122,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/ashok-kumar-rawat"
       },
@@ -1219,7 +1219,7 @@
         "questions": 12,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/ashok-kumar-yadav"
       },
@@ -1243,7 +1243,7 @@
         "questions": 0,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/asit-kumar-mal"
       },
@@ -1267,7 +1267,7 @@
         "questions": 94,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/avimanyu-sethi"
       },
@@ -1291,7 +1291,7 @@
         "questions": 0,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/awadhesh-prasad"
       },
@@ -1315,7 +1315,7 @@
         "questions": 125,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/azad-kirti-jha"
       },
@@ -1334,12 +1334,12 @@
       "liabilities": 17890470,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=5109",
       "prs": {
-        "attendance": 74,
+        "attendance": 75,
         "debates": 2,
         "questions": 192,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/b-k-parthasarathi"
       },
@@ -1378,7 +1378,7 @@
         "questions": 131,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/babu-singh-kushwaha"
       },
@@ -1402,7 +1402,7 @@
         "questions": 150,
         "pmb": 2,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/bachhav-shobha-dinesh"
       },
@@ -1426,7 +1426,7 @@
         "questions": 153,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/baijayant-panda"
       },
@@ -1450,7 +1450,7 @@
         "questions": 220,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/balabhadra-majhi"
       },
@@ -1469,12 +1469,12 @@
       "liabilities": 868102917,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=6657",
       "prs": {
-        "attendance": 86,
-        "debates": 28,
+        "attendance": 87,
+        "debates": 29,
         "questions": 156,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/balashowry-vallabhaneni"
       },
@@ -1493,12 +1493,12 @@
       "liabilities": 25246063,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=5297",
       "prs": {
-        "attendance": 64,
+        "attendance": 65,
         "debates": 6,
         "questions": 38,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/balram-naik-porika"
       },
@@ -1517,12 +1517,12 @@
       "liabilities": 3107392,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=1120",
       "prs": {
-        "attendance": 88,
+        "attendance": 89,
         "debates": 28,
         "questions": 143,
         "pmb": 1,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/balwant-baswant-wankhade"
       },
@@ -1572,11 +1572,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=9088",
       "prs": {
         "attendance": 79,
-        "debates": 9,
+        "debates": 10,
         "questions": 74,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/bapi-haldar"
       },
@@ -1600,7 +1600,7 @@
         "questions": 136,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/basavaraj-bommai"
       },
@@ -1634,12 +1634,12 @@
       "liabilities": 7893411,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=2272",
       "prs": {
-        "attendance": 84,
+        "attendance": 85,
         "debates": 30,
         "questions": 173,
         "pmb": 2,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/benny-behanan"
       },
@@ -1687,7 +1687,7 @@
         "questions": 51,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/bhajan-lal-jatav"
       },
@@ -1706,12 +1706,12 @@
       "liabilities": 6276267,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=3554",
       "prs": {
-        "attendance": 86,
+        "attendance": 87,
         "debates": 8,
         "questions": 52,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/bharat-singh-kushwah"
       },
@@ -1730,12 +1730,12 @@
       "liabilities": 0,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=4067",
       "prs": {
-        "attendance": 95,
+        "attendance": 96,
         "debates": 3,
         "questions": 9,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/bharatbhai-manubhai-sutariya"
       },
@@ -1759,7 +1759,7 @@
         "questions": 249,
         "pmb": 3,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/bharti-pardhi"
       },
@@ -1783,7 +1783,7 @@
         "questions": 299,
         "pmb": 3,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/bhartruhari-mahtab"
       },
@@ -1807,7 +1807,7 @@
         "questions": 230,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/bhaskar-murlidhar-bhagare"
       },
@@ -1826,12 +1826,12 @@
       "liabilities": 607061,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=1932",
       "prs": {
-        "attendance": 88,
+        "attendance": 87,
         "debates": 2,
         "questions": 219,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/bhojraj-nag"
       },
@@ -1850,12 +1850,12 @@
       "liabilities": 24587200,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=5323",
       "prs": {
-        "attendance": 75,
+        "attendance": 76,
         "debates": 8,
         "questions": 237,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/bhumare-sandipanrao-asaram"
       },
@@ -1927,7 +1927,7 @@
         "questions": 210,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/bibhu-prasad-tarai"
       },
@@ -1951,7 +1951,7 @@
         "questions": 307,
         "pmb": 3,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/bidyut-baran-mahato"
       },
@@ -1975,7 +1975,7 @@
         "questions": 72,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/bijuli-kalita-medhi"
       },
@@ -1994,12 +1994,12 @@
       "liabilities": 0,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=1156",
       "prs": {
-        "attendance": 84,
+        "attendance": 85,
         "debates": 9,
         "questions": 131,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/biplab-kumar-deb"
       },
@@ -2018,12 +2018,12 @@
       "liabilities": 1154113,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=8803",
       "prs": {
-        "attendance": 94,
+        "attendance": 93,
         "debates": 39,
         "questions": 79,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/birendra-singh"
       },
@@ -2047,7 +2047,7 @@
         "questions": 29,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/bishnu-pada-ray"
       },
@@ -2071,7 +2071,7 @@
         "questions": 122,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/brijendra-singh-ola"
       },
@@ -2095,7 +2095,7 @@
         "questions": 159,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/brijmohan-agrawal"
       },
@@ -2114,12 +2114,12 @@
       "liabilities": 12241255,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=587",
       "prs": {
-        "attendance": 79,
+        "attendance": 80,
         "debates": 8,
         "questions": 94,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/bunty-vivek-sahu"
       },
@@ -2143,7 +2143,7 @@
         "questions": 262,
         "pmb": 3,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/c-n-annadurai"
       },
@@ -2206,7 +2206,7 @@
         "questions": 214,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta"
       },
@@ -2226,11 +2226,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=3876",
       "prs": {
         "attendance": 87,
-        "debates": 28,
+        "debates": 29,
         "questions": 84,
         "pmb": 1,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes"
       },
@@ -2249,12 +2249,12 @@
       "liabilities": 7348373,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=5299",
       "prs": {
-        "attendance": 88,
+        "attendance": 89,
         "debates": 32,
         "questions": 161,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/chamala-kiran-kumar-reddy"
       },
@@ -2274,11 +2274,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=869",
       "prs": {
         "attendance": 99,
-        "debates": 38,
+        "debates": 39,
         "questions": 88,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/chandan-chauhan"
       },
@@ -2302,7 +2302,7 @@
         "questions": 125,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/chandra-prakash-choudhary"
       },
@@ -2326,7 +2326,7 @@
         "questions": 159,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/chandra-prakash-joshi"
       },
@@ -2345,12 +2345,12 @@
       "liabilities": 0,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=39",
       "prs": {
-        "attendance": 92,
-        "debates": 73,
+        "attendance": 91,
+        "debates": 74,
         "questions": 110,
         "pmb": 6,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/chandrashekhar"
       },
@@ -2374,7 +2374,7 @@
         "questions": 7,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/chandubhai-chhaganbhai-shihora"
       },
@@ -2398,7 +2398,7 @@
         "questions": 130,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/charanjit-singh-channi"
       },
@@ -2417,12 +2417,12 @@
       "liabilities": 10356886,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=9677",
       "prs": {
-        "attendance": 72,
+        "attendance": 73,
         "debates": 10,
         "questions": 184,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 17.5,
+        "natDebates": 17.7,
         "natQuestions": 107,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/chavan-ravindra-vasantrao"
       },
@@ -2461,7 +2461,7 @@
         "questions": 31,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/chhatrapati-shahu-shahaji"
       },
@@ -2485,7 +2485,7 @@
         "questions": 52,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/chhotelal"
       },
@@ -2533,7 +2533,7 @@
         "questions": 187,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/chudasama-rajeshbhai-naranbhai"
       },
@@ -2552,12 +2552,12 @@
       "liabilities": 2957861,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=3603",
       "prs": {
-        "attendance": 95,
+        "attendance": 96,
         "debates": 4,
         "questions": 60,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/dabhi-bharatsinhji-shankarji"
       },
@@ -2581,7 +2581,7 @@
         "questions": 195,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/daggubati-purandheshwari"
       },
@@ -2605,7 +2605,7 @@
         "questions": 165,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/daggumalla-prasada-rao"
       },
@@ -2629,7 +2629,7 @@
         "questions": 265,
         "pmb": 3,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/damodar-agarwal"
       },
@@ -2653,7 +2653,7 @@
         "questions": 46,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/daroga-prasad-saroj"
       },
@@ -2672,12 +2672,12 @@
       "liabilities": 0,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=1833",
       "prs": {
-        "attendance": 95,
+        "attendance": 96,
         "debates": 44,
         "questions": 140,
         "pmb": 2,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/darshan-singh-choudhary"
       },
@@ -2701,7 +2701,7 @@
         "questions": 103,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/dayanidhi-maran"
       },
@@ -2721,11 +2721,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=8497",
       "prs": {
         "attendance": 90,
-        "debates": 18,
+        "debates": 19,
         "questions": 86,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/deepender-singh-hooda"
       },
@@ -2758,7 +2758,16 @@
       "assets": 38881516,
       "liabilities": 280000,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=9708",
-      "prs": null,
+      "prs": {
+        "attendance": 100,
+        "debates": 0,
+        "questions": 0,
+        "pmb": 0,
+        "natAttendance": 85,
+        "natDebates": 0.2,
+        "natQuestions": null,
+        "url": "https://prsindia.org/mptrack/18th-lok-sabha/devasish-sharma"
+      },
       "photoUrl": "https://myneta.info/images_candidate/LokSabha2024/cf642be079a8fc7c7476b240f61c7befd4bf3cb6.jpg"
     },
     {
@@ -2779,7 +2788,7 @@
         "questions": 10,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/devendra-singh-alias-bhole-singh"
       },
@@ -2803,7 +2812,7 @@
         "questions": 76,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/devusinh-chauhan"
       },
@@ -2822,12 +2831,12 @@
       "liabilities": 10000000,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=3537",
       "prs": {
-        "attendance": 77,
-        "debates": 23,
+        "attendance": 78,
+        "debates": 24,
         "questions": 239,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/dhairyasheel-sambhajirao-mane"
       },
@@ -2851,7 +2860,7 @@
         "questions": 65,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/dhanorkar-pratibha-suresh-alias-balubhau"
       },
@@ -2875,7 +2884,7 @@
         "questions": 173,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/dharambir-singh"
       },
@@ -2899,7 +2908,7 @@
         "questions": 0,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 0.8,
+        "natDebates": 1,
         "natQuestions": 12,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/dharmendra-pradhan"
       },
@@ -2923,7 +2932,7 @@
         "questions": 134,
         "pmb": 2,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/dharmendra-yadav"
       },
@@ -2947,7 +2956,7 @@
         "questions": 92,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/dhaval-laxmanbhai-patel"
       },
@@ -2967,11 +2976,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=3589",
       "prs": {
         "attendance": 99,
-        "debates": 42,
+        "debates": 43,
         "questions": 161,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/dileshwar-kamait"
       },
@@ -2990,12 +2999,12 @@
       "liabilities": 3730107,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=2753",
       "prs": {
-        "attendance": 86,
-        "debates": 57,
+        "attendance": 87,
+        "debates": 58,
         "questions": 278,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/dilip-saikia"
       },
@@ -3015,11 +3024,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=3607",
       "prs": {
         "attendance": 82,
-        "debates": 10,
+        "debates": 11,
         "questions": 23,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/dimple-yadav"
       },
@@ -3043,7 +3052,7 @@
         "questions": 133,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/dinesh-chandra-yadav"
       },
@@ -3112,7 +3121,7 @@
         "questions": 25,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/dr-c-n-manjunath"
       },
@@ -3196,7 +3205,7 @@
         "questions": 42,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/dr-pradeep-kumar-panigrahy"
       },
@@ -3235,7 +3244,7 @@
         "questions": 109,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/dr-rajkumar-sangwan"
       },
@@ -3259,7 +3268,7 @@
         "questions": 64,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/dr-rani-sri-kumar"
       },
@@ -3433,7 +3442,7 @@
         "questions": 238,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/dr-rajesh-mishra"
       },
@@ -3496,7 +3505,7 @@
         "questions": 144,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/dr-vinod-kumar-bind"
       },
@@ -3595,7 +3604,7 @@
         "questions": 214,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/dulu-mahato"
       },
@@ -3615,11 +3624,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=196",
       "prs": {
         "attendance": 85,
-        "debates": 24,
+        "debates": 25,
         "questions": 103,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/durai-vaiko"
       },
@@ -3658,7 +3667,7 @@
         "questions": 171,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/dushyant-singh"
       },
@@ -3677,12 +3686,12 @@
       "liabilities": 12325000,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=3386",
       "prs": {
-        "attendance": 58,
+        "attendance": 59,
         "debates": 2,
         "questions": 57,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/e-tukaram"
       },
@@ -3716,12 +3725,12 @@
       "liabilities": 204157216,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=5238",
       "prs": {
-        "attendance": 84,
-        "debates": 23,
+        "attendance": 85,
+        "debates": 24,
         "questions": 190,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/eatala-rajender"
       },
@@ -3745,7 +3754,7 @@
         "questions": 143,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/eswarasamy-k"
       },
@@ -3764,12 +3773,12 @@
       "liabilities": 3380099,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=7",
       "prs": {
-        "attendance": 88,
+        "attendance": 89,
         "debates": 5,
         "questions": 23,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/faggan-singh-kulaste"
       },
@@ -3847,7 +3856,7 @@
         "questions": 257,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/gaikwad-varsha-eknath"
       },
@@ -3895,7 +3904,7 @@
         "questions": 134,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/ganapathy-rajkumar-p"
       },
@@ -3919,7 +3928,7 @@
         "questions": 138,
         "pmb": 2,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/ganesh-singh"
       },
@@ -3943,7 +3952,7 @@
         "questions": 128,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/giridhari-yadav"
       },
@@ -3991,7 +4000,7 @@
         "questions": 154,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/godam-nagesh"
       },
@@ -4015,7 +4024,7 @@
         "questions": 115,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/gopal-jee-thakur"
       },
@@ -4034,12 +4043,12 @@
       "liabilities": 0,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=1886",
       "prs": {
-        "attendance": 73,
-        "debates": 2,
+        "attendance": 74,
+        "debates": 3,
         "questions": 87,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/govind-makthappa-karjol"
       },
@@ -4059,11 +4068,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=5099",
       "prs": {
         "attendance": 91,
-        "debates": 17,
+        "debates": 18,
         "questions": 102,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/gumma-thanuja-rani"
       },
@@ -4087,7 +4096,7 @@
         "questions": 80,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/gurjeet-singh-aujla"
       },
@@ -4141,7 +4150,7 @@
         "questions": 244,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/gyaneshwar-patil"
       },
@@ -4176,11 +4185,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=454",
       "prs": {
         "attendance": 99,
-        "debates": 76,
+        "debates": 77,
         "questions": 167,
         "pmb": 1,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/hanuman-beniwal"
       },
@@ -4204,7 +4213,7 @@
         "questions": 63,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/harendra-singh-malik"
       },
@@ -4228,7 +4237,7 @@
         "questions": 153,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/haribhai-patel"
       },
@@ -4252,7 +4261,7 @@
         "questions": 121,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/harish-chandra-meena"
       },
@@ -4295,12 +4304,12 @@
       "liabilities": 544775134,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=8951",
       "prs": {
-        "attendance": 69,
-        "debates": 29,
+        "attendance": 70,
+        "debates": 30,
         "questions": 90,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/harsimrat-kaur-badal"
       },
@@ -4369,7 +4378,7 @@
         "questions": 125,
         "pmb": 3,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/hibi-eden"
       },
@@ -4388,12 +4397,12 @@
       "liabilities": 0,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=298",
       "prs": {
-        "attendance": 92,
-        "debates": 19,
+        "attendance": 91,
+        "debates": 20,
         "questions": 121,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/imran-masood"
       },
@@ -4413,11 +4422,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=484",
       "prs": {
         "attendance": 92,
-        "debates": 16,
+        "debates": 17,
         "questions": 48,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/indra-hang-subba"
       },
@@ -4437,11 +4446,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=289",
       "prs": {
         "attendance": 95,
-        "debates": 38,
+        "debates": 39,
         "questions": 147,
         "pmb": 1,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/iqra-choudhary"
       },
@@ -4504,7 +4513,7 @@
         "questions": 45,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/jagadish-shettar"
       },
@@ -4523,12 +4532,12 @@
       "liabilities": 0,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=5202",
       "prs": {
-        "attendance": 81,
+        "attendance": 80,
         "debates": 2,
         "questions": 106,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/jagannath-sarkar"
       },
@@ -4548,11 +4557,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=8151",
       "prs": {
         "attendance": 100,
-        "debates": 131,
+        "debates": 132,
         "questions": 198,
         "pmb": 3,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/jagdambika-pal"
       },
@@ -4591,7 +4600,7 @@
         "questions": 168,
         "pmb": 3,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/janardan-singh-sigriwal"
       },
@@ -4649,12 +4658,12 @@
       "liabilities": 3168054,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=5079",
       "prs": {
-        "attendance": 94,
+        "attendance": 93,
         "debates": 13,
         "questions": 25,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/jitendra-kumar-dohare"
       },
@@ -4702,7 +4711,7 @@
         "questions": 28,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/joba-majhi"
       },
@@ -4737,11 +4746,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=3672",
       "prs": {
         "attendance": 82,
-        "debates": 24,
+        "debates": 25,
         "questions": 86,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/joyanta-basumatary"
       },
@@ -4789,7 +4798,7 @@
         "questions": 199,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/jugal-kishore"
       },
@@ -4808,12 +4817,12 @@
       "liabilities": 17920738,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=7950",
       "prs": {
-        "attendance": 79,
+        "attendance": 80,
         "debates": 31,
         "questions": 53,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/june-maliah"
       },
@@ -4832,12 +4841,12 @@
       "liabilities": 0,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=7961",
       "prs": {
-        "attendance": 71,
+        "attendance": 72,
         "debates": 2,
         "questions": 43,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/jyotirmay-singh-mahato"
       },
@@ -4861,7 +4870,7 @@
         "questions": 88,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/jyotsna-charandas-mahant"
       },
@@ -4885,7 +4894,7 @@
         "questions": 102,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/k-e-prakash"
       },
@@ -4920,11 +4929,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=204",
       "prs": {
         "attendance": 64,
-        "debates": 24,
+        "debates": 25,
         "questions": 136,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/k-subbarayan"
       },
@@ -4948,7 +4957,7 @@
         "questions": 0,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/k-rajashekar-basavaraj-hitnal"
       },
@@ -5002,7 +5011,7 @@
         "questions": 106,
         "pmb": 2,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/kadiyam-kavya"
       },
@@ -5022,11 +5031,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=8980",
       "prs": {
         "attendance": 62,
-        "debates": 6,
+        "debates": 7,
         "questions": 26,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/kakoli-ghosh-dastidar"
       },
@@ -5045,12 +5054,12 @@
       "liabilities": 0,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=5153",
       "prs": {
-        "attendance": 82,
+        "attendance": 83,
         "debates": 23,
         "questions": 4,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/kali-charan-munda"
       },
@@ -5074,7 +5083,7 @@
         "questions": 97,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/kali-charan-singh"
       },
@@ -5093,12 +5102,12 @@
       "liabilities": 205892,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=7941",
       "prs": {
-        "attendance": 81,
+        "attendance": 82,
         "debates": 18,
         "questions": 44,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/kalipada-saren-kherwal"
       },
@@ -5122,7 +5131,7 @@
         "questions": 75,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/kalyan-vaijinathrao-kale"
       },
@@ -5141,12 +5150,12 @@
       "liabilities": 1586170,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=732",
       "prs": {
-        "attendance": 81,
+        "attendance": 82,
         "debates": 19,
         "questions": 72,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/kamakhya-prasad-tasa"
       },
@@ -5170,7 +5179,7 @@
         "questions": 235,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/kamaljeet-sehrawat"
       },
@@ -5189,12 +5198,12 @@
       "liabilities": 173886641,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=8764",
       "prs": {
-        "attendance": 84,
+        "attendance": 85,
         "debates": 19,
         "questions": 183,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/kangna-ranaut"
       },
@@ -5218,7 +5227,7 @@
         "questions": 167,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/kanwar-singh-tanwar"
       },
@@ -5242,7 +5251,7 @@
         "questions": 51,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/karan-bhushan-singh"
       },
@@ -5262,11 +5271,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=181",
       "prs": {
         "attendance": 87,
-        "debates": 13,
+        "debates": 14,
         "questions": 82,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/karti-p-chidambaram"
       },
@@ -5290,7 +5299,7 @@
         "questions": 27,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/kartick-chandra-paul"
       },
@@ -5314,7 +5323,7 @@
         "questions": 159,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/kaushalendra-kumar"
       },
@@ -5333,12 +5342,12 @@
       "liabilities": 261740856,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=5128",
       "prs": {
-        "attendance": 86,
+        "attendance": 87,
         "debates": 13,
         "questions": 173,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/kesineni-sivanath-chinni"
       },
@@ -5377,7 +5386,7 @@
         "questions": 297,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/khagen-murmu"
       },
@@ -5396,12 +5405,12 @@
       "liabilities": 9570794,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=3378",
       "prs": {
-        "attendance": 72,
+        "attendance": 73,
         "debates": 13,
         "questions": 68,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/khalilur-rahaman"
       },
@@ -5494,7 +5503,7 @@
         "questions": 34,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/kishori-lal"
       },
@@ -5529,11 +5538,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=5226",
       "prs": {
         "attendance": 94,
-        "debates": 11,
+        "debates": 12,
         "questions": 72,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/konda-vishweshwar-reddy"
       },
@@ -5552,12 +5561,12 @@
       "liabilities": 10444645,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=2323",
       "prs": {
-        "attendance": 86,
+        "attendance": 87,
         "debates": 19,
         "questions": 228,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/kota-srinivas-poojary"
       },
@@ -5581,7 +5590,7 @@
         "questions": 96,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/kripanath-mallah"
       },
@@ -5625,11 +5634,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=7448",
       "prs": {
         "attendance": 97,
-        "debates": 20,
+        "debates": 21,
         "questions": 34,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/krishna-devi-shivshanker-patel"
       },
@@ -5653,7 +5662,7 @@
         "questions": 212,
         "pmb": 2,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/krishna-prasad-tenneti"
       },
@@ -5677,7 +5686,7 @@
         "questions": 136,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/kuldeep-indora"
       },
@@ -5696,12 +5705,12 @@
       "liabilities": 176679000,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=5294",
       "prs": {
-        "attendance": 64,
+        "attendance": 65,
         "debates": 0,
         "questions": 67,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/kunduru-raghuveer"
       },
@@ -5740,7 +5749,7 @@
         "questions": 32,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/laxmikant-pappu-nishad"
       },
@@ -5760,11 +5769,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=7890",
       "prs": {
         "attendance": 96,
-        "debates": 33,
+        "debates": 34,
         "questions": 87,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/lovely-anand"
       },
@@ -5788,7 +5797,7 @@
         "questions": 280,
         "pmb": 3,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/lumbaram"
       },
@@ -5812,7 +5821,7 @@
         "questions": 155,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/m-k-raghavan"
       },
@@ -5832,11 +5841,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=1894",
       "prs": {
         "attendance": 90,
-        "debates": 14,
+        "debates": 15,
         "questions": 32,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/m-mallesh-babu"
       },
@@ -5871,11 +5880,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=5239",
       "prs": {
         "attendance": 96,
-        "debates": 10,
+        "debates": 11,
         "questions": 137,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/madhavaneni-raghunandan-rao"
       },
@@ -5914,7 +5923,7 @@
         "questions": 99,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/mahendra-singh-solanky"
       },
@@ -5938,7 +5947,7 @@
         "questions": 112,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/mahesh-kashyap"
       },
@@ -5962,7 +5971,7 @@
         "questions": 188,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/mahima-kumari-mewar"
       },
@@ -5981,12 +5990,12 @@
       "liabilities": 0,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=5085",
       "prs": {
-        "attendance": 88,
-        "debates": 17,
+        "attendance": 89,
+        "debates": 18,
         "questions": 74,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/mahua-moitra"
       },
@@ -6025,7 +6034,7 @@
         "questions": 143,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/malaiyarasan-d"
       },
@@ -6049,7 +6058,7 @@
         "questions": 100,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/malvika-devi"
       },
@@ -6073,7 +6082,7 @@
         "questions": 74,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/malvinder-singh-kang"
       },
@@ -6097,7 +6106,7 @@
         "questions": 129,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/mani-a"
       },
@@ -6121,7 +6130,7 @@
         "questions": 170,
         "pmb": 3,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/manickam-tagore-b"
       },
@@ -6145,7 +6154,7 @@
         "questions": 241,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/manish-jaiswal"
       },
@@ -6169,7 +6178,7 @@
         "questions": 140,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/manju-sharma"
       },
@@ -6193,7 +6202,7 @@
         "questions": 252,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/manna-lal-rawat"
       },
@@ -6232,7 +6241,7 @@
         "questions": 56,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/manoj-kumar"
       },
@@ -6256,7 +6265,7 @@
         "questions": 4,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/manoj-tigga"
       },
@@ -6280,7 +6289,7 @@
         "questions": 276,
         "pmb": 3,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/manoj-tiwari"
       },
@@ -6319,7 +6328,7 @@
         "questions": 111,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/matheswaran-v-s"
       },
@@ -6343,7 +6352,7 @@
         "questions": 12,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/mian-altaf-ahmad"
       },
@@ -6367,7 +6376,7 @@
         "questions": 0,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/misha-bharti"
       },
@@ -6386,12 +6395,12 @@
       "liabilities": 431294,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=7213",
       "prs": {
-        "attendance": 65,
+        "attendance": 66,
         "debates": 13,
         "questions": 27,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/mitali-bag"
       },
@@ -6430,7 +6439,7 @@
         "questions": 143,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/mohammad-jawed"
       },
@@ -6450,11 +6459,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=902",
       "prs": {
         "attendance": 94,
-        "debates": 14,
+        "debates": 15,
         "questions": 53,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/mohibbullah"
       },
@@ -6478,7 +6487,7 @@
         "questions": 242,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/mohite-patil-dhairyasheel-rajsinh"
       },
@@ -6497,12 +6506,12 @@
       "liabilities": 150000,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=7512",
       "prs": {
-        "attendance": 88,
-        "debates": 19,
+        "attendance": 87,
+        "debates": 20,
         "questions": 79,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/mohmad-haneefa"
       },
@@ -6541,7 +6550,7 @@
         "questions": 75,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/mukesh-rajput"
       },
@@ -6565,7 +6574,7 @@
         "questions": 203,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/mukeshkumar-chandrakaant-dalal"
       },
@@ -6589,7 +6598,7 @@
         "questions": 168,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/murari-lal-meena"
       },
@@ -6608,12 +6617,12 @@
       "liabilities": 1713126,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=1451",
       "prs": {
-        "attendance": 88,
+        "attendance": 87,
         "debates": 12,
         "questions": 61,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/murasoli-s"
       },
@@ -6657,11 +6666,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=3132",
       "prs": {
         "attendance": 89,
-        "debates": 90,
+        "debates": 92,
         "questions": 117,
         "pmb": 3,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/n-k-premachandran"
       },
@@ -6685,7 +6694,7 @@
         "questions": 287,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/naba-charan-majhi"
       },
@@ -6709,7 +6718,7 @@
         "questions": 130,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/nalin-soren"
       },
@@ -6733,7 +6742,7 @@
         "questions": 23,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/narayan-das-ahirwar"
       },
@@ -6781,7 +6790,7 @@
         "questions": 18,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/naresh-chandra-uttam-patel"
       },
@@ -6805,7 +6814,7 @@
         "questions": 264,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/naresh-ganpat-mhaske"
       },
@@ -6829,7 +6838,7 @@
         "questions": 123,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/naveen-jindal"
       },
@@ -6853,7 +6862,7 @@
         "questions": 116,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/neeraj-maurya"
       },
@@ -6877,7 +6886,7 @@
         "questions": 265,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/nilesh-dnyandev-lanke"
       },
@@ -6921,11 +6930,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=8770",
       "prs": {
         "attendance": 100,
-        "debates": 73,
+        "debates": 74,
         "questions": 257,
         "pmb": 6,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/nishikant-dubey"
       },
@@ -6997,7 +7006,7 @@
         "questions": 0,
         "pmb": 0,
         "natAttendance": null,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/om-birla"
       },
@@ -7036,7 +7045,7 @@
         "questions": 228,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/p-c-mohan"
       },
@@ -7060,7 +7069,7 @@
         "questions": 148,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/p-v-midhun-reddy"
       },
@@ -7084,7 +7093,7 @@
         "questions": 299,
         "pmb": 6,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/p-p-chaudhary"
       },
@@ -7132,7 +7141,7 @@
         "questions": 101,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/parbhubhai-nagarbhai-vasava"
       },
@@ -7156,7 +7165,7 @@
         "questions": 43,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/parimal-suklabaidya"
       },
@@ -7180,7 +7189,7 @@
         "questions": 142,
         "pmb": 1,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/parshottambhai-rupala"
       },
@@ -7199,12 +7208,12 @@
       "liabilities": 11051557,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=7118",
       "prs": {
-        "attendance": 17,
+        "attendance": 18,
         "debates": 2,
         "questions": 7,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/partha-bhowmick"
       },
@@ -7228,7 +7237,7 @@
         "questions": 130,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/patel-umeshbhai-babubhai"
       },
@@ -7247,12 +7256,12 @@
       "liabilities": 119670558,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=5183",
       "prs": {
-        "attendance": 61,
+        "attendance": 62,
         "debates": 14,
         "questions": 100,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/pathan-yusuf"
       },
@@ -7276,7 +7285,7 @@
         "questions": 22,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/phani-bhusan-choudhury"
       },
@@ -7324,7 +7333,7 @@
         "questions": 194,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/poonamben-hematbhai-maadam"
       },
@@ -7348,7 +7357,7 @@
         "questions": 168,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/prabhakar-reddy-vemireddy"
       },
@@ -7372,7 +7381,7 @@
         "questions": 3,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/pradan-baruah"
       },
@@ -7396,7 +7405,7 @@
         "questions": 235,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/pradeep-kumar-singh"
       },
@@ -7420,7 +7429,7 @@
         "questions": 171,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/pradeep-purohit"
       },
@@ -7463,12 +7472,12 @@
       "liabilities": 0,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=4321",
       "prs": {
-        "attendance": 91,
+        "attendance": 90,
         "debates": 39,
         "questions": 171,
         "pmb": 1,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/praniti-sushilkumar-shinde"
       },
@@ -7492,7 +7501,7 @@
         "questions": 0,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/prasun-banerjee"
       },
@@ -7516,7 +7525,7 @@
         "questions": 170,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/pratap-chandra-sarangi"
       },
@@ -7535,12 +7544,12 @@
       "liabilities": 0,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=9628",
       "prs": {
-        "attendance": 83,
-        "debates": 46,
+        "attendance": 86,
+        "debates": 47,
         "questions": 96,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/pratima-mondal"
       },
@@ -7564,7 +7573,7 @@
         "questions": 40,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/praveen-khandelwal"
       },
@@ -7588,7 +7597,7 @@
         "questions": 334,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/praveen-patel"
       },
@@ -7608,11 +7617,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=8097",
       "prs": {
         "attendance": 97,
-        "debates": 20,
+        "debates": 21,
         "questions": 85,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/priya-saroj"
       },
@@ -7636,7 +7645,7 @@
         "questions": 47,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 17.5,
+        "natDebates": 17.7,
         "natQuestions": 107,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/priyanka-gandhi-vadra"
       },
@@ -7655,12 +7664,12 @@
       "liabilities": 15743768,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=4024",
       "prs": {
-        "attendance": 60,
+        "attendance": 61,
         "debates": 2,
         "questions": 4,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/priyanka-satish-jarkiholi"
       },
@@ -7699,7 +7708,7 @@
         "questions": 182,
         "pmb": 1,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/putta-mahesh-kumar"
       },
@@ -7738,7 +7747,7 @@
         "questions": 19,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/rabindra-narayan-behera"
       },
@@ -7757,12 +7766,12 @@
       "liabilities": 0,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=7209",
       "prs": {
-        "attendance": 45,
+        "attendance": 46,
         "debates": 5,
         "questions": 117,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/rachna-banerjee"
       },
@@ -7781,12 +7790,12 @@
       "liabilities": 2941310,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=7856",
       "prs": {
-        "attendance": 95,
+        "attendance": 96,
         "debates": 4,
         "questions": 0,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/radha-mohan-singh"
       },
@@ -7805,12 +7814,12 @@
       "liabilities": 72386247,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=3398",
       "prs": {
-        "attendance": 51,
+        "attendance": 52,
         "debates": 3,
         "questions": 49,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/radhakrishna"
       },
@@ -7829,12 +7838,12 @@
       "liabilities": 124610,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=3425",
       "prs": {
-        "attendance": 84,
+        "attendance": 85,
         "debates": 4,
         "questions": 89,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/radheshyam-rathiya"
       },
@@ -7854,11 +7863,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=7651",
       "prs": {
         "attendance": null,
-        "debates": 17,
+        "debates": 18,
         "questions": 64,
         "pmb": 0,
         "natAttendance": null,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/rahul-gandhi"
       },
@@ -7882,7 +7891,7 @@
         "questions": 164,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/rahul-kaswan"
       },
@@ -7906,7 +7915,7 @@
         "questions": 96,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/rahul-singh-lodhi"
       },
@@ -7950,11 +7959,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=1771",
       "prs": {
         "attendance": 93,
-        "debates": 51,
+        "debates": 52,
         "questions": 145,
         "pmb": 1,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/raj-kumar-roat"
       },
@@ -8004,11 +8013,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=9587",
       "prs": {
         "attendance": 96,
-        "debates": 35,
+        "debates": 36,
         "questions": 109,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/raja-ram-singh"
       },
@@ -8043,11 +8052,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=9348",
       "prs": {
         "attendance": 99,
-        "debates": 48,
+        "debates": 49,
         "questions": 147,
         "pmb": 3,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/rajeev-rai"
       },
@@ -8066,12 +8075,12 @@
       "liabilities": 17236808,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=2710",
       "prs": {
-        "attendance": 81,
-        "debates": 70,
+        "attendance": 80,
+        "debates": 71,
         "questions": 141,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/rajesh-ranjan-alias-pappu-yadav"
       },
@@ -8095,7 +8104,7 @@
         "questions": 210,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/rajesh-verma"
       },
@@ -8119,7 +8128,7 @@
         "questions": 133,
         "pmb": 5,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/rajiv-pratap-rudy"
       },
@@ -8167,7 +8176,7 @@
         "questions": 141,
         "pmb": 1,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/rajkumar-chahar"
       },
@@ -8191,7 +8200,7 @@
         "questions": 126,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/rajmohan-unnithan"
       },
@@ -8210,12 +8219,12 @@
       "liabilities": 439992,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=3430",
       "prs": {
-        "attendance": 95,
+        "attendance": 96,
         "debates": 11,
         "questions": 36,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/rajpalsinh-mahendrasinh-jadav"
       },
@@ -8234,12 +8243,12 @@
       "liabilities": 8288936,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=5381",
       "prs": {
-        "attendance": 70,
+        "attendance": 71,
         "debates": 0,
         "questions": 55,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/rakesh-rathor"
       },
@@ -8263,7 +8272,7 @@
         "questions": 113,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/rakibul-hussain"
       },
@@ -8282,12 +8291,12 @@
       "liabilities": 3745441,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=8150",
       "prs": {
-        "attendance": 97,
+        "attendance": 96,
         "debates": 11,
         "questions": 7,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/ram-prasad-chaudhary"
       },
@@ -8307,11 +8316,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=8159",
       "prs": {
         "attendance": 100,
-        "debates": 37,
+        "debates": 38,
         "questions": 91,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/ram-shiromani-verma"
       },
@@ -8335,7 +8344,7 @@
         "questions": 142,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/ramasahayam-raghuram-reddy"
       },
@@ -8354,12 +8363,12 @@
       "liabilities": 363092,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=8073",
       "prs": {
-        "attendance": 83,
+        "attendance": 82,
         "debates": 3,
         "questions": 31,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/rambhual-nishad"
       },
@@ -8383,7 +8392,7 @@
         "questions": 113,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/ramesh-awasthi"
       },
@@ -8422,7 +8431,7 @@
         "questions": 112,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/ramprit-mandal"
       },
@@ -8446,7 +8455,7 @@
         "questions": 169,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/ramvir-singh-bidhuri"
       },
@@ -8470,7 +8479,7 @@
         "questions": 29,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/ranjit-dutta"
       },
@@ -8509,7 +8518,7 @@
         "questions": 114,
         "pmb": 2,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/rao-rajendra-singh"
       },
@@ -8533,7 +8542,7 @@
         "questions": 0,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/ravi-shankar-prasad"
       },
@@ -8568,11 +8577,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=7481",
       "prs": {
         "attendance": 99,
-        "debates": 51,
+        "debates": 52,
         "questions": 243,
         "pmb": 3,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/ravindra-dattaram-waikar"
       },
@@ -8591,12 +8600,12 @@
       "liabilities": 17814634,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=8791",
       "prs": {
-        "attendance": 70,
-        "debates": 29,
+        "attendance": 71,
+        "debates": 30,
         "questions": 277,
         "pmb": 3,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/ravindra-shukla-alias-ravi-kishan"
       },
@@ -8620,7 +8629,7 @@
         "questions": 62,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/robert-bruce-c"
       },
@@ -8644,7 +8653,7 @@
         "questions": 51,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/rodmal-nagar"
       },
@@ -8664,11 +8673,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=2129",
       "prs": {
         "attendance": 94,
-        "debates": 18,
+        "debates": 19,
         "questions": 159,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/roop-kumari-choudhary"
       },
@@ -8692,7 +8701,7 @@
         "questions": 111,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/ruchi-vira"
       },
@@ -8716,7 +8725,7 @@
         "questions": 41,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/rudra-narayan-pany"
       },
@@ -8751,11 +8760,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=356",
       "prs": {
         "attendance": 93,
-        "debates": 27,
+        "debates": 28,
         "questions": 7,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/s-supongmeren-jamir"
       },
@@ -8779,7 +8788,7 @@
         "questions": 111,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/sachithanantham-r"
       },
@@ -8803,7 +8812,7 @@
         "questions": 15,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/sagar-eshwar-khandre"
       },
@@ -8827,7 +8836,7 @@
         "questions": 14,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/saleng-a-sangma"
       },
@@ -8851,7 +8860,7 @@
         "questions": 88,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/sambit-patra"
       },
@@ -8870,12 +8879,12 @@
       "liabilities": 624502,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=9447",
       "prs": {
-        "attendance": 88,
+        "attendance": 89,
         "debates": 24,
         "questions": 102,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/sanatan-pandey"
       },
@@ -8894,12 +8903,12 @@
       "liabilities": 11400000,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=4175",
       "prs": {
-        "attendance": 95,
+        "attendance": 96,
         "debates": 11,
         "questions": 69,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/sandhya-ray"
       },
@@ -8923,7 +8932,7 @@
         "questions": 230,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/sanjay-dina-patil"
       },
@@ -8966,12 +8975,12 @@
       "liabilities": 94874636,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=1978",
       "prs": {
-        "attendance": 86,
-        "debates": 25,
+        "attendance": 85,
+        "debates": 26,
         "questions": 170,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/sanjay-uttamrao-deshmukh"
       },
@@ -8995,7 +9004,7 @@
         "questions": 146,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/sanjna-jatav"
       },
@@ -9019,7 +9028,7 @@
         "questions": 22,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/santosh-pandey"
       },
@@ -9043,7 +9052,7 @@
         "questions": 167,
         "pmb": 3,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/saptagiri-sankar-ulaka"
       },
@@ -9067,7 +9076,7 @@
         "questions": 1,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/sarabjeet-singh-khalsa"
       },
@@ -9111,11 +9120,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=1464",
       "prs": {
         "attendance": 88,
-        "debates": 14,
+        "debates": 15,
         "questions": 112,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/sasikanth-senthil"
       },
@@ -9139,7 +9148,7 @@
         "questions": 19,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/satabdi-roy"
       },
@@ -9178,7 +9187,7 @@
         "questions": 176,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/satpal-brahamchari"
       },
@@ -9222,11 +9231,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=9062",
       "prs": {
         "attendance": 84,
-        "debates": 12,
+        "debates": 13,
         "questions": 107,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/sayani-ghosh"
       },
@@ -9250,7 +9259,7 @@
         "questions": 33,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/selja"
       },
@@ -9299,12 +9308,12 @@
       "liabilities": 1500000,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=3121",
       "prs": {
-        "attendance": 75,
-        "debates": 19,
+        "attendance": 76,
+        "debates": 20,
         "questions": 147,
         "pmb": 2,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/shafi-parambil"
       },
@@ -9328,7 +9337,7 @@
         "questions": 227,
         "pmb": 3,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/shambhavi"
       },
@@ -9352,7 +9361,7 @@
         "questions": 175,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/shankar-lalwani"
       },
@@ -9395,12 +9404,12 @@
       "liabilities": 0,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=9465",
       "prs": {
-        "attendance": 95,
+        "attendance": 94,
         "debates": 18,
         "questions": 121,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/shashank-mani"
       },
@@ -9420,11 +9429,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=2313",
       "prs": {
         "attendance": 89,
-        "debates": 36,
+        "debates": 37,
         "questions": 138,
         "pmb": 6,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor"
       },
@@ -9463,7 +9472,7 @@
         "questions": 30,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/sher-singh-ghubaya"
       },
@@ -9482,12 +9491,12 @@
       "liabilities": 1000000,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=8331",
       "prs": {
-        "attendance": 84,
+        "attendance": 85,
         "debates": 12,
         "questions": 2,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/shiv-pal-singh-patel-dr-s-p-singh"
       },
@@ -9506,12 +9515,12 @@
       "liabilities": 4430205,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=3618",
       "prs": {
-        "attendance": 82,
+        "attendance": 83,
         "debates": 1,
         "questions": 45,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/shivmangal-singh-tomar"
       },
@@ -9583,7 +9592,7 @@
         "questions": 231,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/shobhanaben-mahendrasinh-baraiya"
       },
@@ -9603,11 +9612,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=1890",
       "prs": {
         "attendance": 80,
-        "debates": 20,
+        "debates": 21,
         "questions": 31,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/shreyas-m-patel"
       },
@@ -9705,11 +9714,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=8964",
       "prs": {
         "attendance": 83,
-        "debates": 67,
+        "debates": 69,
         "questions": 178,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/sougata-ray"
       },
@@ -9733,7 +9742,7 @@
         "questions": 157,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/sribharat-mathukumili"
       },
@@ -9757,7 +9766,7 @@
         "questions": 103,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/sudha-r"
       },
@@ -9776,12 +9785,12 @@
       "liabilities": 57394347,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=9560",
       "prs": {
-        "attendance": 95,
+        "attendance": 96,
         "debates": 35,
         "questions": 110,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/sudhakar-singh"
       },
@@ -9815,12 +9824,12 @@
       "liabilities": 0,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=7157",
       "prs": {
-        "attendance": 95,
+        "attendance": 96,
         "debates": 25,
         "questions": 152,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/sukanta-kumar-panigrahi"
       },
@@ -9868,7 +9877,7 @@
         "questions": 67,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/sukhdeo-bhagat"
       },
@@ -9892,7 +9901,7 @@
         "questions": 96,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/sukhjinder-singh-randhawa"
       },
@@ -9926,12 +9935,12 @@
       "liabilities": 55678947,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=2193",
       "prs": {
-        "attendance": 61,
+        "attendance": 62,
         "debates": 2,
         "questions": 46,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/sunil-bose"
       },
@@ -9955,7 +9964,7 @@
         "questions": 132,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/sunil-kumar"
       },
@@ -9975,11 +9984,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=4316",
       "prs": {
         "attendance": 97,
-        "debates": 75,
+        "debates": 76,
         "questions": 247,
         "pmb": 3,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/supriya-sule"
       },
@@ -9998,12 +10007,12 @@
       "liabilities": 0,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=9601",
       "prs": {
-        "attendance": 71,
+        "attendance": 72,
         "debates": 0,
         "questions": 0,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/surendra-prasad-yadav"
       },
@@ -10066,7 +10075,7 @@
         "questions": 176,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/suresh-kumar-kashyap"
       },
@@ -10090,7 +10099,7 @@
         "questions": 165,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/suresh-kumar-shetkar"
       },
@@ -10114,7 +10123,7 @@
         "questions": 0,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/swami-sachchidanand-hari-sakshi"
       },
@@ -10168,7 +10177,7 @@
         "questions": 148,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/tanuj-punia"
       },
@@ -10192,7 +10201,7 @@
         "questions": 113,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/tapir-gao"
       },
@@ -10216,7 +10225,7 @@
         "questions": 71,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/tariq-anwar"
       },
@@ -10250,12 +10259,12 @@
       "liabilities": 0,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=2629",
       "prs": {
-        "attendance": 79,
+        "attendance": 80,
         "debates": 28,
         "questions": 214,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/tejasvi-surya"
       },
@@ -10289,12 +10298,12 @@
       "liabilities": 3563277,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=703",
       "prs": {
-        "attendance": 72,
+        "attendance": 73,
         "debates": 8,
         "questions": 131,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/tharaniventhan-m-s"
       },
@@ -10314,11 +10323,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=816",
       "prs": {
         "attendance": 65,
-        "debates": 17,
+        "debates": 18,
         "questions": 125,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/thirumaavalavan-thol"
       },
@@ -10366,7 +10375,7 @@
         "questions": 149,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/trivendra-singh-rawat"
       },
@@ -10390,7 +10399,7 @@
         "questions": 73,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/ujjwal-raman-singh"
       },
@@ -10414,7 +10423,7 @@
         "questions": 138,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/ummeda-ram-beniwal"
       },
@@ -10438,7 +10447,7 @@
         "questions": 74,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/utkarsh-verma-madhur"
       },
@@ -10482,11 +10491,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=5248",
       "prs": {
         "attendance": 88,
-        "debates": 17,
+        "debates": 18,
         "questions": 86,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/vamsi-krishna-gaddam"
       },
@@ -10520,12 +10529,12 @@
       "liabilities": 0,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=531",
       "prs": {
-        "attendance": 79,
+        "attendance": 80,
         "debates": 13,
         "questions": 71,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/ve-vaithilingam"
       },
@@ -10549,7 +10558,7 @@
         "questions": 2,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/veena-devi"
       },
@@ -10568,12 +10577,12 @@
       "liabilities": 3854273,
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=3442",
       "prs": {
-        "attendance": 82,
+        "attendance": 83,
         "debates": 14,
         "questions": 270,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/vijay-baghel"
       },
@@ -10597,7 +10606,7 @@
         "questions": 163,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/vijay-kumar-dubay"
       },
@@ -10621,7 +10630,7 @@
         "questions": 194,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/vijayakumar-alias-vijay-vasanth"
       },
@@ -10645,7 +10654,7 @@
         "questions": 82,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/vijaylakshmi-devi"
       },
@@ -10665,11 +10674,11 @@
       "sourceUrl": "https://myneta.info/LokSabha2024/candidate.php?candidate_id=3856",
       "prs": {
         "attendance": 90,
-        "debates": 87,
+        "debates": 88,
         "questions": 208,
         "pmb": 3,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/vishal-dada-prakashbapu-patil"
       },
@@ -10708,7 +10717,7 @@
         "questions": 224,
         "pmb": 3,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/vishnu-dayal-ram"
       },
@@ -10732,7 +10741,7 @@
         "questions": 26,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/vivek-thakur"
       },
@@ -10756,7 +10765,7 @@
         "questions": 146,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/y-s-avinash-reddy"
       },
@@ -10780,7 +10789,7 @@
         "questions": 123,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar"
       },
@@ -10804,7 +10813,7 @@
         "questions": 271,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/yogender-chandoliya"
       },
@@ -10828,7 +10837,7 @@
         "questions": 123,
         "pmb": 0,
         "natAttendance": 85,
-        "natDebates": 21.5,
+        "natDebates": 21.7,
         "natQuestions": 120,
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/zia-ur-rehman"
       },
