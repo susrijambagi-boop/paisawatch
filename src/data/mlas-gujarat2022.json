@@ -5,8 +5,8 @@
   "house": "Gujarat Legislative Assembly",
   "stateName": "Gujarat",
   "stateSlug": "gujarat",
-  "scrapedAt": "2026-12-10T17:35:27.894Z",
-  "count": 162,
+  "scrapedAt": "2026-12-11T18:57:24.502Z",
+  "count": 161,
   "records": [
     {
       "id": "4917",
@@ -22,21 +22,6 @@
       "sourceUrl": "https://myneta.info/gujarat2022/candidate.php?candidate_id=4917",
       "prs": null,
       "photoUrl": null
-    },
-    {
-      "id": "6127",
-      "name": "Ahir(Bharvad) Jethabhai",
-      "constituency": "SHEHRA",
-      "state": "Gujarat",
-      "stateSlug": "gujarat",
-      "party": "BJP",
-      "criminalCases": 1,
-      "education": "Graduate",
-      "assets": 185942503,
-      "liabilities": 51691028,
-      "sourceUrl": "https://myneta.info/gujarat2022/candidate.php?candidate_id=6127",
-      "prs": null,
-      "photoUrl": "https://myneta.info/images_candidate/Gujarat2022/4ec6f4971016f31df6ec8676ea6c35b6d3a1444b.jpg"
     },
     {
       "id": "5753",
@@ -279,6 +264,21 @@
       "photoUrl": null
     },
     {
+      "id": "5089",
+      "name": "Arvind Shantilal Rana",
+      "constituency": "SURAT EAST",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "party": "BJP",
+      "criminalCases": 0,
+      "education": "12th Pass",
+      "assets": 56333105,
+      "liabilities": 0,
+      "sourceUrl": "https://myneta.info/gujarat2022/candidate.php?candidate_id=5089",
+      "prs": null,
+      "photoUrl": null
+    },
+    {
       "id": "5024",
       "name": "Arvindbhai Jinabhai Ladani",
       "constituency": "MANAVADAR",
@@ -395,6 +395,21 @@
       "assets": 27989092,
       "liabilities": 1602000,
       "sourceUrl": "https://myneta.info/gujarat2022/candidate.php?candidate_id=5016",
+      "prs": null,
+      "photoUrl": null
+    },
+    {
+      "id": "4944",
+      "name": "Bharatbhai Kikubhai Patel",
+      "constituency": "VALSAD",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "party": "BJP",
+      "criminalCases": 0,
+      "education": "Post Graduate",
+      "assets": 31404528,
+      "liabilities": 538758,
+      "sourceUrl": "https://myneta.info/gujarat2022/candidate.php?candidate_id=4944",
       "prs": null,
       "photoUrl": null
     },
@@ -1059,21 +1074,6 @@
       "photoUrl": null
     },
     {
-      "id": "5231",
-      "name": "Jagdishbhai Prabhubhai Makwana",
-      "constituency": "WADHWAN",
-      "state": "Gujarat",
-      "stateSlug": "gujarat",
-      "party": "BJP",
-      "criminalCases": 0,
-      "education": "Graduate",
-      "assets": 15222987,
-      "liabilities": 1450000,
-      "sourceUrl": "https://myneta.info/gujarat2022/candidate.php?candidate_id=5231",
-      "prs": null,
-      "photoUrl": "https://myneta.info/images_candidate/Gujarat2022/45a6b1b08529a6110fbb550b12220ca4bb4fdbfc.jpg"
-    },
-    {
       "id": "5519",
       "name": "Janakbhai Talaviya",
       "constituency": "LATHI",
@@ -1314,21 +1314,6 @@
       "photoUrl": null
     },
     {
-      "id": "5455",
-      "name": "Kantibhai Himmatbhai Balar",
-      "constituency": "SURAT NORTH",
-      "state": "Gujarat",
-      "stateSlug": "gujarat",
-      "party": "BJP",
-      "criminalCases": 0,
-      "education": "Literate",
-      "assets": 540715015,
-      "liabilities": 34942639,
-      "sourceUrl": "https://myneta.info/gujarat2022/candidate.php?candidate_id=5455",
-      "prs": null,
-      "photoUrl": null
-    },
-    {
       "id": "5930",
       "name": "Kantibhai Kalabhai Kharadi",
       "constituency": "DANTA (ST)",
@@ -1539,17 +1524,17 @@
       "photoUrl": "https://myneta.info/images_candidate/Gujarat2022/6c5463ed6358fcfc861bc9139c41a910a8208345.jpg"
     },
     {
-      "id": "5449",
-      "name": "Kishor Kanani (Kumar)",
-      "constituency": "VARACHHA ROAD",
+      "id": "5403",
+      "name": "Kokani Mohanbhai Dhedabhai",
+      "constituency": "VYARA (ST)",
       "state": "Gujarat",
       "stateSlug": "gujarat",
       "party": "BJP",
       "criminalCases": 0,
-      "education": "8th Pass",
-      "assets": 13489258,
-      "liabilities": 1025000,
-      "sourceUrl": "https://myneta.info/gujarat2022/candidate.php?candidate_id=5449",
+      "education": "Post Graduate",
+      "assets": 1856590,
+      "liabilities": 0,
+      "sourceUrl": "https://myneta.info/gujarat2022/candidate.php?candidate_id=5403",
       "prs": null,
       "photoUrl": null
     },
@@ -1715,6 +1700,21 @@
       "assets": 31747621,
       "liabilities": 690470,
       "sourceUrl": "https://myneta.info/gujarat2022/candidate.php?candidate_id=6141",
+      "prs": null,
+      "photoUrl": null
+    },
+    {
+      "id": "4964",
+      "name": "Manubhai M. Patel (Fogwa)",
+      "constituency": "UDHNA",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "party": "BJP",
+      "criminalCases": 0,
+      "education": "8th Pass",
+      "assets": 69179013,
+      "liabilities": 251550,
+      "sourceUrl": "https://myneta.info/gujarat2022/candidate.php?candidate_id=4964",
       "prs": null,
       "photoUrl": null
     },
@@ -1895,21 +1895,6 @@
       "assets": 23044667,
       "liabilities": 0,
       "sourceUrl": "https://myneta.info/gujarat2022/candidate.php?candidate_id=6163",
-      "prs": null,
-      "photoUrl": null
-    },
-    {
-      "id": "4940",
-      "name": "Patkar Ramanlal Nanubhai",
-      "constituency": "UMBERGAON (ST)",
-      "state": "Gujarat",
-      "stateSlug": "gujarat",
-      "party": "BJP",
-      "criminalCases": 0,
-      "education": "8th Pass",
-      "assets": 32866468,
-      "liabilities": 1500000,
-      "sourceUrl": "https://myneta.info/gujarat2022/candidate.php?candidate_id=4940",
       "prs": null,
       "photoUrl": null
     },
